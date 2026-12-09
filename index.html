@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jorge Batista, MBA | Project Manager · Portafolio de Proyectos</title>
+<meta name="description" content="Portafolio de proyectos de Jorge Batista, MBA, Project Manager: mercadeo educativo, transformación digital y mejora continua.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230A2540'/><text x='50' y='66' font-size='48' font-family='Arial' font-weight='700' fill='%232BB5A0' text-anchor='middle'>JB</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0A2540; --blue:#1F5FBF; --sky:#5BC0EB; --ice:#EAF4FB;
+  --teal:#0E8C8C; --mint:#2BB5A0; --ink:#12263F; --muted:#5B6B7F;
+  --line:#D9E6F1; --bg:#F5F9FC; --card:#fff;
+  --grad:linear-gradient(135deg,#0A2540 0%,#1F5FBF 55%,#0E8C8C 100%);
+  --r:16px; --shadow:0 6px 22px rgba(10,37,64,.08);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+/* NAV */
+nav{position:sticky;top:0;z-index:20;background:rgba(10,37,64,.92);backdrop-filter:blur(8px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{color:#fff;font-weight:700;letter-spacing:.2px;display:flex;align-items:center;gap:10px}
+.logo i{font-style:normal;background:var(--mint);color:var(--navy);width:32px;height:32px;border-radius:9px;display:grid;place-items:center;font-size:.85rem;font-weight:800}
+nav a.l{color:#CFE3F5;text-decoration:none;font-size:.9rem;margin-left:22px;font-weight:500}
+nav a.l:hover{color:#fff}
+/* HERO */
+header.hero{background:var(--grad);color:#fff;position:relative;overflow:hidden;padding:84px 0 110px}
+header.hero::before,header.hero::after{content:"";position:absolute;border-radius:50%;background:rgba(91,192,235,.14)}
+header.hero::before{width:520px;height:520px;right:-120px;top:-180px}
+header.hero::after{width:320px;height:320px;left:-100px;bottom:-160px;background:rgba(43,181,160,.18)}
+.hero .wrap{position:relative;z-index:1}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;color:#BFF0E6;background:rgba(255,255,255,.1);padding:6px 14px;border-radius:99px;margin-bottom:22px}
+h1{font-size:clamp(2.3rem,5.5vw,4rem);line-height:1.08;font-weight:800;letter-spacing:-1px}
+h1 span{color:#8FE3D2}
+.hero p{max-width:640px;margin-top:20px;font-size:1.1rem;color:#D6E8F7}
+.btns{margin-top:32px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 24px;border-radius:12px;font-weight:600;text-decoration:none;font-size:.95rem;transition:.2s}
+.btn.p{background:var(--mint);color:var(--navy)} .btn.p:hover{background:#4fd0bb}
+.btn.s{border:1.5px solid rgba(255,255,255,.45);color:#fff} .btn.s:hover{background:rgba(255,255,255,.12)}
+/* KPIs */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:-62px;position:relative;z-index:2}
+.kpi{background:var(--card);border-radius:var(--r);padding:22px;box-shadow:var(--shadow);border-top:4px solid var(--blue)}
+.kpi:nth-child(2){border-color:var(--sky)} .kpi:nth-child(3){border-color:var(--teal)} .kpi:nth-child(4){border-color:var(--mint)}
+.kpi b{display:block;font-size:2.3rem;font-weight:800;color:var(--navy);line-height:1}
+.kpi small{color:var(--muted);font-size:.85rem;font-weight:500}
+/* SECTIONS */
+section{padding:72px 0 0}
+.tag{color:var(--teal);font-weight:700;font-size:.8rem;letter-spacing:1.5px;text-transform:uppercase}
+h2{font-size:1.9rem;color:var(--navy);margin:6px 0 8px;letter-spacing:-.4px}
+.sub{color:var(--muted);max-width:640px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
+.panel{background:var(--card);border-radius:var(--r);padding:26px;box-shadow:var(--shadow)}
+.panel h3{font-size:1.05rem;color:var(--navy);margin-bottom:16px}
+.bar{display:grid;grid-template-columns:150px 1fr 34px;gap:12px;align-items:center;margin:10px 0;font-size:.88rem}
+.bar span:first-child{color:var(--ink);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .t{height:10px;background:var(--ice);border-radius:99px;overflow:hidden}
+.bar .t i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--blue),var(--mint));width:0;transition:width .9s ease}
+.bar b{text-align:right;color:var(--navy)}
+/* FILTERS */
+.filters{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 14px;align-items:center}
+.filters input,.filters select{font:inherit;padding:11px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);min-width:0}
+.filters input{flex:1 1 240px} .filters input:focus,.filters select:focus{outline:none;border-color:var(--blue)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.chip{border:1.5px solid var(--line);background:#fff;color:var(--ink);font:inherit;font-size:.85rem;font-weight:500;padding:7px 14px;border-radius:99px;cursor:pointer;transition:.15s}
+.chip:hover{border-color:var(--blue)}
+.chip.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.count{color:var(--muted);font-size:.9rem;margin:10px 0 18px}
+/* CARDS */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:20px}
+.card{background:var(--card);border-radius:var(--r);padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column;border:1px solid transparent;transition:.2s;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--c,var(--blue))}
+.card:hover{transform:translateY(-4px);border-color:var(--line);box-shadow:0 14px 34px rgba(10,37,64,.13)}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;margin-bottom:10px}
+.prog{font-size:.72rem;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--c,var(--blue))}
+.role{font-size:.72rem;font-weight:600;background:var(--ice);color:var(--blue);padding:4px 10px;border-radius:99px;white-space:nowrap}
+.card h4{font-size:1.12rem;color:var(--navy);line-height:1.3;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.9rem;flex:1}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}
+.tools em{font-style:normal;font-size:.74rem;font-weight:500;background:#E3F5F2;color:#0B6F6F;padding:3px 10px;border-radius:7px}
+.met{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;border-top:1px solid var(--line);padding-top:14px}
+.met div{text-align:center} .met b{display:block;font-size:1.25rem;color:var(--navy);font-weight:800}
+.met small{font-size:.68rem;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;font-weight:600}
+.empty{padding:40px;text-align:center;color:var(--muted);background:#fff;border-radius:var(--r)}
+/* FOOTER */
+footer{margin-top:90px;background:var(--navy);color:#B9CCE0;padding:44px 0;text-align:center}
+footer b{color:#fff;font-size:1.1rem;display:block;margin-bottom:6px}
+footer a{color:#8FE3D2;text-decoration:none;margin:0 10px;font-weight:500}
+footer small{display:block;margin-top:14px;opacity:.7}
+@media(max-width:760px){.two{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.bar{grid-template-columns:110px 1fr 30px}nav a.l{display:none}header.hero{padding:60px 0 100px}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <div class="logo"><i>JB</i> Jorge Batista, MBA</div>
+  <div><a class="l" href="#resumen">Resumen</a><a class="l" href="#proyectos">Proyectos</a><a class="l" href="#contacto">Contacto</a></div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <span class="eyebrow">Portafolio de Proyectos</span>
+  <h1>Jorge Batista, <span>MBA</span><br>Project Manager</h1>
+  <p id="tagline"></p>
+  <div class="btns"><a class="btn p" href="#proyectos">Ver proyectos</a><a class="btn s" href="#resumen">Resumen ejecutivo</a></div>
+</div></header>
+
+<main class="wrap">
+  <div class="kpis" id="kpis"></div>
+
+  <section id="resumen">
+    <span class="tag">Resumen ejecutivo</span>
+    <h2>Panorama del portafolio</h2>
+    <p class="sub">Distribución de los proyectos por programa, rol desempeñado y herramientas más utilizadas.</p>
+    <div class="two">
+      <div class="panel"><h3>Proyectos por programa</h3><div id="barsProg"></div></div>
+      <div class="panel"><h3>Herramientas más utilizadas</h3><div id="barsTools"></div></div>
+    </div>
+  </section>
+
+  <section id="proyectos">
+    <span class="tag">Portafolio</span>
+    <h2>Proyectos</h2>
+    <p class="sub">Filtra por programa, rol o herramienta, o busca por palabra clave.</p>
+    <div class="filters">
+      <input id="q" type="search" placeholder="Buscar proyecto, descripción o herramienta…" aria-label="Buscar">
+      <select id="role" aria-label="Rol"></select>
+    </div>
+    <div class="chips" id="progChips"></div>
+    <div class="chips" id="toolChips"></div>
+    <div class="count" id="count"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+</main>
+
+<footer id="contacto"><div class="wrap">
+  <b>Jorge Batista, MBA</b>
+  Project Manager
+  <div style="margin-top:16px" id="links"></div>
+  <small>© <span id="yr"></span> Jorge Batista, MBA · Portafolio de proyectos</small>
+</div></footer>
+
+<script>
+/* ====== CONFIGURACIÓN (edita aquí) ====== */
+const CONFIG = {
+  email: "",      // ej: "tucorreo@dominio.com"
+  linkedin: "",   // ej: "https://www.linkedin.com/in/tu-perfil"
+  github: ""      // ej: "https://github.com/tu-usuario"
+};
+
+/* ====== DATOS (generados desde Control_de_Proyectos_Portafolio.xlsx) ====== */
+const PROJECTS = [
+ {
+  "name": "Gestión de Carteras",
+  "desc": "Gestión de renovaciones de coberturas de riesgo para distintos activos asegurables en cuentas de brokers, con análisis de riesgo y administración de cartera.",
+  "program": "Sin programa asociado",
+  "role": "Asistente de Proyecto",
+  "tools": [
+   "Excel/SaaS Interno"
+  ],
+  "metrics": [
+   4,
+   6,
+   4
+  ]
+ },
+ {
+  "name": "Renovaciones de Coberturas",
+  "desc": "Gestión de renovaciones de flotas y elaboración de propuestas de contratos de renovación para carteras con primas superiores a 1K.",
+  "program": "Sin programa asociado",
+  "role": "Asistente de Proyecto",
+  "tools": [
+   "Excel/SaaS Interno"
+  ],
+  "metrics": [
+   4,
+   6,
+   4
+  ]
+ },
+ {
+  "name": "Engagement de Servicios AIESEC",
+  "desc": "Estrategia de acercamiento a universidades para implementar programas de intercambio estudiantil, con gestión de alianzas y atracción de participantes.",
+  "program": "Sin programa asociado",
+  "role": "Líder de Proyecto",
+  "tools": [
+   "Excel/SaaS Interno/Hub Global"
+  ],
+  "metrics": [
+   4,
+   5,
+   4
+  ]
+ },
+ {
+  "name": "Identidad Corporativa",
+  "desc": "Transformación digital de la identidad corporativa mediante la incorporación de dominios y firmas corporativas para correo electrónico y servicios en la nube.",
+  "program": "Transformación Digital",
+  "role": "Líder de Proyecto",
+  "tools": [
+   "Google Workspace",
+   "Trello",
+   "Notion"
+  ],
+  "metrics": [
+   5,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "Identidad Digital y Social Media",
+  "desc": "Desarrollo de la identidad digital en redes sociales mediante campañas de reconocimiento y penetración de marca, con contenido orgánico y SEO.",
+  "program": "Transformación Digital",
+  "role": "Líder de Proyecto",
+  "tools": [
+   "Google Analytics",
+   "Google Trends",
+   "Trello",
+   "Notion",
+   "Herramientas de IA"
+  ],
+  "metrics": [
+   5,
+   7,
+   5
+  ]
+ },
+ {
+  "name": "Identidad Estudiantil",
+  "desc": "Proyecto de mercadeo educativo para crear el branding institucional alineado a un tótem de marca.",
+  "program": "Mercadeo Educativo",
+  "role": "Líder de Proyecto",
+  "tools": [
+   "Trello",
+   "Google Workspace",
+   "Notion"
+  ],
+  "metrics": [
+   4,
+   5,
+   4
+  ]
+ },
+ {
+  "name": "Proyecto de Manual de Marca",
+  "desc": "Diseño y elaboración de un manual de marca corporativo con lineamientos para piezas digitales y publicitarias.",
+  "program": "Mercadeo Educativo",
+  "role": "Líder de Proyecto",
+  "tools": [
+   "Notion",
+   "Google Workspace",
+   "Trello"
+  ],
+  "metrics": [
+   4,
+   5,
+   3
+  ]
+ },
+ {
+  "name": "Innovación Docente",
+  "desc": "Programa integral de capacitación en herramientas pedagógicas y TIC, integradas en los ciclos de enseñanza y aprendizaje, como iniciativa de mejora continua.",
+  "program": "Mejora Continua",
+  "role": "Project Manager",
+  "tools": [
+   "Google Workspace",
+   "Trello",
+   "Notion",
+   "Herramientas de IA"
+  ],
+  "metrics": [
+   5,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "Transformación Web/Responsive",
+  "desc": "Fase 1 de la transformación del sitio web de HTML a diseño responsive en WordPress.",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "WordPress",
+   "Jira",
+   "Google Analytics",
+   "Google Workspace"
+  ],
+  "metrics": [
+   6,
+   8,
+   5
+  ]
+ },
+ {
+  "name": "Proyecto Funnel de Admisiones Fase I",
+  "desc": "Diagnóstico del embudo de ventas (funnel) de admisiones, mejora del recorrido del cliente y creación de buyer personas.",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "HubSpot",
+   "Google Analytics",
+   "Excel",
+   "Power BI"
+  ],
+  "metrics": [
+   5,
+   7,
+   5
+  ]
+ },
+ {
+  "name": "Alianzas Institucionales",
+  "desc": "Gestión de relaciones públicas y alianzas con entidades afines a la industria, como organizaciones gremiales y grupos de interés.",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "HubSpot",
+   "Notion",
+   "Google Workspace"
+  ],
+  "metrics": [
+   4,
+   5,
+   4
+  ]
+ },
+ {
+  "name": "Proyecto de Egresados",
+  "desc": "Vinculación y gestión de una base de datos de egresados para generar networking profesional.",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "HubSpot",
+   "Excel",
+   "Google Workspace"
+  ],
+  "metrics": [
+   4,
+   5,
+   4
+  ]
+ },
+ {
+  "name": "Resiliencia Pandemia 00",
+  "desc": "Plan de resiliencia financiera para sostener la continuidad operativa de la organización durante la pandemia, mediante distintas actividades de impacto.",
+  "program": "Sin programa asociado",
+  "role": "Project Manager",
+  "tools": [
+   "Excel",
+   "Microsoft Project",
+   "Power BI",
+   "Google Workspace"
+  ],
+  "metrics": [
+   5,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "Análisis de Riesgo y Coberturas Seguros",
+  "desc": "Análisis de coberturas, riesgos, beneficios y planes de seguros para colaboradores en distintos procesos de renovación.",
+  "program": "Mejora Continua",
+  "role": "Project Manager",
+  "tools": [
+   "Excel",
+   "Power BI",
+   "Google Workspace"
+  ],
+  "metrics": [
+   4,
+   5,
+   4
+  ]
+ },
+ {
+  "name": "Imagen de Aniversario - Branding",
+  "desc": "Renovación de la imagen institucional para una campaña de aniversario, con enfoque en branding y comunicación de marca.",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "Trello",
+   "Google Workspace",
+   "Meta Ads"
+  ],
+  "metrics": [
+   4,
+   5,
+   4
+  ]
+ },
+ {
+  "name": "Evento Tour Logístico",
+  "desc": "Planificación y coordinación logística de un viaje para más de 3 personas a actividades de la organización fuera del país.",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "Microsoft Project",
+   "Excel",
+   "Trello",
+   "Google Workspace"
+  ],
+  "metrics": [
+   6,
+   7,
+   5
+  ]
+ },
+ {
+  "name": "Proyectos Congresos Internacionales",
+  "desc": "Vinculación con entidades internacionales afines a la organización para elaborar planes de acción a nivel país y región.",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "Microsoft Project",
+   "Notion",
+   "Google Workspace"
+  ],
+  "metrics": [
+   5,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "Proyecto Valores",
+  "desc": "Diseño de un proyecto integral que traduce la misión y la visión de la organización en lineamientos de mediano y largo plazo.",
+  "program": "Mejora Continua",
+  "role": "Project Manager",
+  "tools": [
+   "Notion",
+   "Google Workspace"
+  ],
+  "metrics": [
+   4,
+   5,
+   4
+  ]
+ },
+ {
+  "name": "Convención Universitaria",
+  "desc": "Diseño del plan de la primera fase para la formalización de un convenio universitario.",
+  "program": "Mejora Continua",
+  "role": "Project Manager",
+  "tools": [
+   "Microsoft Project",
+   "Notion",
+   "Google Workspace"
+  ],
+  "metrics": [
+   4,
+   5,
+   4
+  ]
+ },
+ {
+  "name": "Mejora CEIPAN",
+  "desc": "Plan de mejora y de aumento de presencia en el mercado de una línea de servicios adicional de la organización.",
+  "program": "Mejora Continua",
+  "role": "Project Manager",
+  "tools": [
+   "Excel",
+   "Trello",
+   "Google Analytics",
+   "Google Ads"
+  ],
+  "metrics": [
+   4,
+   5,
+   4
+  ]
+ },
+ {
+  "name": "Social Media Paid",
+  "desc": "Diseño de un plan de campañas pagadas en redes sociales, apalancado con contenido orgánico.",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "Meta Ads",
+   "Google Ads",
+   "Google Analytics",
+   "Excel"
+  ],
+  "metrics": [
+   4,
+   6,
+   4
+  ]
+ },
+ {
+  "name": "Integración Canales de Comunicación",
+  "desc": "Creación de un sistema de atención al cliente por WhatsApp y mejora de la comunicación masiva con los clientes.",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "HubSpot",
+   "Trello",
+   "Google Workspace"
+  ],
+  "metrics": [
+   5,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "Implementación Bots Fase 1",
+  "desc": "Implementación del primer bot de respuesta con manejo automatizado de preguntas frecuentes (FAQ).",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "Jira",
+   "Notion",
+   "Herramientas de IA",
+   "Plataformas SaaS"
+  ],
+  "metrics": [
+   5,
+   7,
+   5
+  ]
+ },
+ {
+  "name": "Analítica Web/Social Media",
+  "desc": "Fase 1 de recopilación y análisis de datos sobre tendencias de mercado y uso de redes sociales.",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "Google Analytics",
+   "Google Trends",
+   "Power BI",
+   "Excel"
+  ],
+  "metrics": [
+   4,
+   6,
+   4
+  ]
+ },
+ {
+  "name": "Proyecto de Capacitación - Asistentes",
+  "desc": "Capacitación del personal en tecnologías emergentes y herramientas de productividad.",
+  "program": "Mejora Continua",
+  "role": "Project Manager",
+  "tools": [
+   "Google Workspace",
+   "Notion",
+   "Trello",
+   "Herramientas de IA"
+  ],
+  "metrics": [
+   4,
+   5,
+   4
+  ]
+ },
+ {
+  "name": "Actualización Web",
+  "desc": "Mejora del sitio web responsive: capacidad, almacenamiento, contenido y elementos visuales.",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "WordPress",
+   "Jira",
+   "Google Analytics",
+   "SEO"
+  ],
+  "metrics": [
+   5,
+   7,
+   5
+  ]
+ },
+ {
+  "name": "Proyecto Entornos Colaborativos",
+  "desc": "Implementación general de SharePoint para la gestión de documentación interna y el trabajo colaborativo.",
+  "program": "Mejora Continua",
+  "role": "Project Manager",
+  "tools": [
+   "Google Workspace",
+   "Notion"
+  ],
+  "metrics": [
+   5,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "Fase 1 - Pantallas Interactivas",
+  "desc": "Fase 1 de implementación y creación de aulas interactivas para la mejora continua de la enseñanza.",
+  "program": "Mejora Continua",
+  "role": "Project Manager",
+  "tools": [
+   "Microsoft Project",
+   "Trello",
+   "Excel",
+   "Google Workspace"
+  ],
+  "metrics": [
+   6,
+   7,
+   5
+  ]
+ },
+ {
+  "name": "Implementación Supervisión Personal",
+  "desc": "Mejora de formatos y del sistema de supervisión de personal mediante la digitalización de documentos existentes con tabulación automática.",
+  "program": "Mejora Continua",
+  "role": "Project Manager",
+  "tools": [
+   "Excel",
+   "Google Workspace",
+   "Power BI"
+  ],
+  "metrics": [
+   4,
+   5,
+   4
+  ]
+ },
+ {
+  "name": "English Project - Corporativo",
+  "desc": "Plan de mejora del nivel de inglés en áreas operativas mediante campañas de idiomas y entrenamientos.",
+  "program": "Mejora Continua",
+  "role": "Project Manager",
+  "tools": [
+   "Google Workspace",
+   "Trello",
+   "Excel"
+  ],
+  "metrics": [
+   4,
+   5,
+   4
+  ]
+ },
+ {
+  "name": "Fase 1 - Proyecto Expansión PO",
+  "desc": "Fase 1 del diseño de un plan de expansión para una sede en otra región del país.",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "Microsoft Project",
+   "Excel",
+   "Power BI",
+   "Notion"
+  ],
+  "metrics": [
+   5,
+   7,
+   5
+  ]
+ },
+ {
+  "name": "Fase 1 - Proyecto Edu Superior",
+  "desc": "Planificación del proyecto de educación superior para la creación de una universidad basada en la filosofía de la institución.",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "Microsoft Project",
+   "Notion",
+   "Excel",
+   "Google Workspace"
+  ],
+  "metrics": [
+   6,
+   8,
+   6
+  ]
+ },
+ {
+  "name": "Fase 1 - Pre Factibilidad",
+  "desc": "Estudio de grupo focal y estudio de escritorio de pre factibilidad para la expansión de una sede.",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "Excel",
+   "Power BI",
+   "Google Trends",
+   "Google Workspace"
+  ],
+  "metrics": [
+   4,
+   6,
+   4
+  ]
+ },
+ {
+  "name": "Posicionamiento",
+  "desc": "Estudio de mercado para conocer el posicionamiento de la marca de la organización.",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "Google Trends",
+   "Google Analytics",
+   "Excel",
+   "Power BI"
+  ],
+  "metrics": [
+   4,
+   6,
+   4
+  ]
+ },
+ {
+  "name": "Proyecto IA Docente Fase 1",
+  "desc": "Implementación de herramientas de inteligencia artificial (IA) para la educación.",
+  "program": "Mejora Continua",
+  "role": "Project Manager",
+  "tools": [
+   "Herramientas de IA",
+   "Google Workspace",
+   "Trello",
+   "Notion"
+  ],
+  "metrics": [
+   4,
+   5,
+   4
+  ]
+ },
+ {
+  "name": "Proyecto IA Docente",
+  "desc": "Capacitación para la ejecución de proyectos con inteligencia artificial (IA) en educación.",
+  "program": "Mejora Continua",
+  "role": "Project Manager",
+  "tools": [
+   "Herramientas de IA",
+   "Google Workspace",
+   "Trello",
+   "Notion"
+  ],
+  "metrics": [
+   4,
+   5,
+   4
+  ]
+ },
+ {
+  "name": "Proyecto Funnel de Admisiones Fase II",
+  "desc": "Mejora del embudo de ventas (funnel) y del flujo de clientes de la organización.",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "HubSpot",
+   "Power BI",
+   "Google Analytics",
+   "Excel"
+  ],
+  "metrics": [
+   4,
+   6,
+   4
+  ]
+ },
+ {
+  "name": "Proyecto CRM Bot",
+  "desc": "Integración de un bot con el CRM de la institución.",
+  "program": "Mercadeo Educativo",
+  "role": "Asociado",
+  "tools": [
+   "HubSpot",
+   "Jira",
+   "Herramientas de IA"
+  ],
+  "metrics": [
+   5,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "Proyecto Convenio Universitario",
+  "desc": "Fase 1 de inicio y desarrollo de un convenio universitario.",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "Notion",
+   "Microsoft Project",
+   "Google Workspace"
+  ],
+  "metrics": [
+   4,
+   5,
+   4
+  ]
+ },
+ {
+  "name": "Pantallas Interactivas",
+  "desc": "Fase de capacitación general para la implementación de pantallas interactivas y entornos educativos inteligentes.",
+  "program": "Mejora Continua",
+  "role": "Project Manager",
+  "tools": [
+   "Trello",
+   "Google Workspace",
+   "Excel"
+  ],
+  "metrics": [
+   4,
+   5,
+   4
+  ]
+ },
+ {
+  "name": "Fase 1 - Convenio MVP",
+  "desc": "Fase 1 del proyecto de expansión de sedes y convenio deportivo y académico con partes interesadas (stakeholders).",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "Microsoft Project",
+   "Notion",
+   "Excel"
+  ],
+  "metrics": [
+   5,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "Fase 1 - Diagnóstico de Procesos",
+  "desc": "Diagnóstico y auditoría de procesos para mejorar los flujos operativos de los puestos directivos.",
+  "program": "Mejora Continua",
+  "role": "Project Manager",
+  "tools": [
+   "Excel",
+   "Power BI",
+   "Notion",
+   "Google Workspace"
+  ],
+  "metrics": [
+   5,
+   7,
+   5
+  ]
+ },
+ {
+  "name": "Directorio Digital - Fase 1 Portal",
+  "desc": "Creación de un portal digital para colaboradores basado en tecnologías de búsqueda rápida.",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "WordPress",
+   "SQL",
+   "Jira",
+   "Google Workspace"
+  ],
+  "metrics": [
+   5,
+   7,
+   5
+  ]
+ },
+ {
+  "name": "Proyecto Liderazgo Supera",
+  "desc": "Proyecto de liderazgo estudiantil para desarrollar competencias blandas y de liderazgo.",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "Trello",
+   "Google Workspace",
+   "Notion"
+  ],
+  "metrics": [
+   4,
+   5,
+   4
+  ]
+ },
+ {
+  "name": "Anuarios Evolución",
+  "desc": "Creación de un sistema de anuarios digitales y mejora del branding para fortalecer la imagen y el alcance de la organización.",
+  "program": "Mejora Continua",
+  "role": "Project Manager",
+  "tools": [
+   "WordPress",
+   "Google Workspace",
+   "Trello"
+  ],
+  "metrics": [
+   4,
+   5,
+   4
+  ]
+ },
+ {
+  "name": "Campañas Publicitarias",
+  "desc": "Campañas publicitarias basadas en la propuesta de valor de la institución para la generación de leads.",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "Google Ads",
+   "Meta Ads",
+   "Google Analytics",
+   "HubSpot"
+  ],
+  "metrics": [
+   4,
+   6,
+   4
+  ]
+ },
+ {
+  "name": "Estudio Interno - Cuantitativo",
+  "desc": "Estudio de mercado interno (in house) con análisis de tendencias, comportamiento del cliente, datos de consumo y encuestas de satisfacción.",
+  "program": "Mercadeo Educativo",
+  "role": "Project Manager",
+  "tools": [
+   "Excel",
+   "SQL",
+   "Power BI",
+   "Google Workspace"
+  ],
+  "metrics": [
+   5,
+   7,
+   5
+  ]
+ },
+ {
+  "name": "Proyecto Clima Laboral",
+  "desc": "Estudio de clima laboral interno para la mejora continua.",
+  "program": "Mejora Continua",
+  "role": "Asociado",
+  "tools": [
+   "Google Workspace",
+   "Excel",
+   "Power BI"
+  ],
+  "metrics": [
+   4,
+   5,
+   4
+  ]
+ },
+ {
+  "name": "Creación PMO",
+  "desc": "Creación de la primera oficina de gestión de proyectos (PMO) para programas especiales educativos y operativos de la organización.",
+  "program": "Mejora Continua",
+  "role": "Project Manager",
+  "tools": [
+   "Microsoft Project",
+   "Jira",
+   "Notion",
+   "Power BI",
+   "Excel"
+  ],
+  "metrics": [
+   6,
+   9,
+   6
+  ]
+ },
+ {
+  "name": "Implementación LMS Fase 1",
+  "desc": "Fase 1 de implementación de un sistema de gestión del aprendizaje (LMS) para la gestión educativa y entornos colaborativos.",
+  "program": "Mejora Continua",
+  "role": "Asociado",
+  "tools": [
+   "Jira",
+   "Trello",
+   "Google Workspace",
+   "Notion"
+  ],
+  "metrics": [
+   6,
+   8,
+   6
+  ]
+ }
+];
+
+/* ====== LÓGICA ====== */
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const PALETTE = ['#1F5FBF','#0E8C8C','#2BB5A0','#5BC0EB','#0A2540'];
+const progs = [...new Set(PROJECTS.map(p => p.program))];
+const colorOf = p => PALETTE[progs.indexOf(p) % PALETTE.length];
+const count = (arr) => { const m = {}; arr.forEach(x => m[x] = (m[x]||0)+1); return Object.entries(m).sort((a,b)=>b[1]-a[1]); };
+const toolCount = count(PROJECTS.flatMap(p => p.tools));
+const avg = i => (PROJECTS.reduce((s,p)=>s+p.metrics[i],0)/PROJECTS.length).toFixed(1);
+
+let fProg = 'Todos', fTool = null;
+
+function init(){
+  $('yr').textContent = new Date().getFullYear();
+  $('tagline').textContent = `${PROJECTS.length} proyectos de gestión en mercadeo educativo, transformación digital y mejora continua, con enfoque en resultados, herramientas modernas y trabajo con partes interesadas.`;
+  $('kpis').innerHTML = [
+    [PROJECTS.length,'Proyectos gestionados'],
+    [PROJECTS.filter(p=>/project manager/i.test(p.role)).length,'Como Project Manager'],
+    [toolCount.length,'Herramientas dominadas'],
+    [avg(1),'Entregables promedio por proyecto']
+  ].map(([n,l])=>`<div class="kpi"><b>${n}</b><small>${l}</small></div>`).join('');
+
+  const bars = (el, data, max) => { $(el).innerHTML = data.map(([k,v])=>`<div class="bar"><span title="${esc(k)}">${esc(k)}</span><div class="t"><i data-w="${v/max*100}"></i></div><b>${v}</b></div>`).join(''); };
+  const pc = count(PROJECTS.map(p=>p.program));
+  bars('barsProg', pc, pc[0][1]);
+  bars('barsTools', toolCount.slice(0,8), toolCount[0][1]);
+  setTimeout(()=>document.querySelectorAll('.bar i').forEach(i=>i.style.width=i.dataset.w+'%'),150);
+
+  const roles = ['Todos los roles', ...new Set(PROJECTS.map(p=>p.role))];
+  $('role').innerHTML = roles.map(r=>`<option>${esc(r)}</option>`).join('');
+  $('progChips').innerHTML = ['Todos', ...progs].map(p=>`<button class="chip ${p==='Todos'?'on':''}" data-prog="${esc(p)}">${esc(p)}</button>`).join('');
+  $('toolChips').innerHTML = toolCount.slice(0,10).map(([t])=>`<button class="chip" data-tool="${esc(t)}">${esc(t)}</button>`).join('');
+
+  $('progChips').onclick = e => { const b=e.target.closest('[data-prog]'); if(!b) return; fProg=b.dataset.prog; document.querySelectorAll('[data-prog]').forEach(x=>x.classList.toggle('on',x===b)); render(); };
+  $('toolChips').onclick = e => { const b=e.target.closest('[data-tool]'); if(!b) return; fTool = fTool===b.dataset.tool ? null : b.dataset.tool; document.querySelectorAll('[data-tool]').forEach(x=>x.classList.toggle('on',x.dataset.tool===fTool)); render(); };
+  $('q').oninput = render; $('role').onchange = render;
+
+  const links = [];
+  if(CONFIG.email) links.push(`<a href="mailto:${esc(CONFIG.email)}">Correo</a>`);
+  if(CONFIG.linkedin) links.push(`<a href="${esc(CONFIG.linkedin)}" target="_blank" rel="noopener">LinkedIn</a>`);
+  if(CONFIG.github) links.push(`<a href="${esc(CONFIG.github)}" target="_blank" rel="noopener">GitHub</a>`);
+  $('links').innerHTML = links.join('');
+  render();
+}
+
+function render(){
+  const q = $('q').value.trim().toLowerCase(), role = $('role').value;
+  const list = PROJECTS.filter(p =>
+    (fProg==='Todos' || p.program===fProg) &&
+    (role==='Todos los roles' || p.role===role) &&
+    (!fTool || p.tools.includes(fTool)) &&
+    (!q || (p.name+' '+p.desc+' '+p.tools.join(' ')).toLowerCase().includes(q)));
+  $('count').textContent = `Mostrando ${list.length} de ${PROJECTS.length} proyectos`;
+  $('grid').innerHTML = list.length ? list.map(p=>`
+    <article class="card" style="--c:${colorOf(p.program)}">
+      <div class="top"><span class="prog">${esc(p.program)}</span><span class="role">${esc(p.role)}</span></div>
+      <h4>${esc(p.name)}</h4>
+      <p>${esc(p.desc)}</p>
+      <div class="tools">${p.tools.map(t=>`<em>${esc(t)}</em>`).join('')}</div>
+      <div class="met"><div><b>${p.metrics[0]}</b><small>Hitos</small></div><div><b>${p.metrics[1]}</b><small>Entregables</small></div><div><b>${p.metrics[2]}</b><small>Artefactos</small></div></div>
+    </article>`).join('') : '<div class="empty">No hay proyectos que coincidan con los filtros.</div>';
+}
+init();
+</script>
+</body>
+</html>
